@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/gin-gonic/gin v1.12.0
 	github.com/joho/godotenv v1.5.1
-	github.com/yaronf/httpsign v0.7.0
+	github.com/yaronf/httpsign v0.7.1
 	go.woodpecker-ci.org/woodpecker/v3 v3.21.0
 	golang.org/x/oauth2 v0.38.0
 )
